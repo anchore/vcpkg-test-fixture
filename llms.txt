@@ -1,0 +1,13 @@
+# vcpkg-test-fixture
+
+This is a custom vcpkg git registry for testing the vcpkg cataloger in Anchore's syft project.
+
+## Structure
+
+- `ports/` - Contains vcpkg port definitions for various libraries (fmt, vcpkg-cmake, vcpkg-cmake-config, vcpkg-sample-library)
+- `versions/` - Contains version information and baselines for the registry
+- Each port includes portfile.cmake, vcpkg.json, and related configuration files
+
+## Purpose
+
+This repository serves as a test fixture to validate vcpkg package detection and cataloging functionality in syft, Anchore's SBOM generation tool.
